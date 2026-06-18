@@ -1,0 +1,66 @@
+/* Fonte e cores institucionais */
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 20px;
+}
+
+:root {
+    --tema-cor: #0d6efd;          /* azul principal */
+    --tema-cor-secundaria: #6c757d; /* cinza */
+    --tema-cor-sucesso: #198754;  /* verde */
+    --tema-cor-erro: #dc3545;     /* vermelho */
+}
+
+/* Botões */
+.btn-tema {
+    background-color: var(--tema-cor);
+    color: #fff;
+}
+.btn-tema:hover {
+    opacity: 0.9;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--tema-cor);
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Tabelas */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+/* 🌙 Dark mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+body.dark-mode .form-control {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    border: 1px solid #333;
+}
+body.dark-mode .table {
+    color: #e0e0e0;
+}
+body.dark-mode .table th,
+body.dark-mode .table td {
+    border: 1px solid #333;
+}
+body.dark-mode .btn-tema {
+    background-color: #333;
+    color: #fff;
+}
+body.dark-mode .btn-secondary {
+    background-color: #444;
+    color: #fff;
+}

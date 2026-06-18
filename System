@@ -1,0 +1,15 @@
+/hospital-system
+   /css
+      style.css
+   /js
+      script.js
+   /php
+      connect.php
+      insert.php
+      update.php
+      delete.php
+      list.php
+   /sql
+      hospital.sql
+   /img
+   index.php
